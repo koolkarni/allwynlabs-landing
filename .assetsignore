@@ -1,0 +1,37 @@
+# Files that must NOT be uploaded as public assets.
+# Syntax is gitignore-style. A leading "/" anchors a pattern to the repo root,
+# so root-level patterns do not also hit files inside img/ or resume/.
+# Only index.html, img/ and the tracked files in resume/ are served.
+
+# Repo / tooling files
+.git
+.gitignore
+.assetsignore
+.claude-flow/
+.wrangler/
+node_modules/
+wrangler.toml
+powershell.bat
+/vedios/
+
+# Personal documents and images at the root (IDs, NOCs, signatures, etc.)
+/*.pdf
+/*.jpg
+/*.zip
+/adharVin.jpg
+/sign nik.png
+/signHAK.png
+
+# Unused design/banner source files at the root
+/linkedin-banner*
+/Allwyn Labs website redesign/
+/Allwyn Labs website redesign2/
+/Allwyn Labs website redesign.zip
+
+# Untracked working files inside resume/ (only tracked resume files are served)
+resume/*-source.png
+resume/nikhil-profile-preview.png
+resume/nikhil.jpeg
+resume/priyanka.png
+resume/vinay.png
+resume/Nikhil_Resume_USA (1).pdf
