@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e3a5f">
+  <meta name="description" content="Nikhil H Kulkarni is a Lead Software Engineer specializing in distributed systems, platform architecture, and cloud-native products.">
+  <title>Nikhil H Kulkarni | Lead Software Engineer</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1a1a1a;
+      --muted: #555;
+      --line: #d6d9de;
+      --accent: #1e3a5f;
+      --paper: #fff;
+      --ground: #eceef1;
+      --soft: #f5f6f8;
+      --content: 1120px;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--ground);
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      overflow-x: clip;
+      font-size: 16px;
+      line-height: 1.65;
+      background: var(--ground);
+    }
+
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid #6f91b8; outline-offset: 4px; }
+    .shell { width: min(var(--content), calc(100% - 48px)); margin-inline: auto; }
+    .page { min-height: 100vh; background: var(--paper); }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px 28px;
+      min-height: 76px;
+      border-bottom: 1px solid var(--line);
+    }
+    .top-contact { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+    .top-contact a {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .top-contact a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .brand {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 750;
+      letter-spacing: .08em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+    .nav { display: flex; flex-wrap: wrap; gap: 8px 26px; align-items: center; }
+    .nav a {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 160ms ease;
+    }
+    .nav a:hover { color: var(--accent); }
+
+    .hero {
+      display: block;
+      padding-block: clamp(64px, 10vw, 128px) clamp(56px, 8vw, 96px);
+    }
+    .hero-copy { max-width: 900px; }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { width: 28px; height: 2px; background: var(--accent); content: ""; }
+    h1 {
+      max-width: 720px;
+      margin: 0;
+      color: var(--accent);
+      font-size: clamp(42px, 6vw, 72px);
+      font-weight: 720;
+      line-height: 1.04;
+    }
+    .role {
+      max-width: 680px;
+      margin: 18px 0 0;
+      font-size: clamp(19px, 2.4vw, 25px);
+      font-weight: 600;
+      line-height: 1.35;
+    }
+    .intro {
+      max-width: 680px;
+      margin: 22px 0 0;
+      color: #363b42;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .hero-meta span + span::before {
+      margin-right: 18px;
+      color: #a4a9af;
+      content: "/";
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border: 1px solid var(--accent);
+      border-radius: 3px;
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 160ms ease, color 160ms ease;
+    }
+    .button.primary { color: #fff; background: var(--accent); }
+    .button:hover { color: #fff; background: #294d77; }
+    .proof {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-block: 1px solid var(--line);
+      background: var(--soft);
+    }
+    .proof-item { min-width: 0; padding: 24px clamp(14px, 3vw, 32px); }
+    .proof-item + .proof-item { border-left: 1px solid var(--line); }
+    .proof-number { display: block; color: var(--accent); font-size: 28px; font-weight: 750; line-height: 1.1; }
+    .proof-label { display: block; margin-top: 6px; color: var(--muted); font-size: 12px; line-height: 1.45; }
+
+    .section { padding-block: clamp(64px, 9vw, 104px); }
+    .section + .section { border-top: 1px solid var(--line); }
+    .section-heading {
+      display: grid;
+      grid-template-columns: minmax(180px, .7fr) minmax(0, 1.3fr);
+      gap: 24px 56px;
+      align-items: end;
+      margin-bottom: 42px;
+    }
+    .section-kicker {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    h2 { margin: 0; color: var(--accent); font-size: clamp(30px, 4vw, 42px); line-height: 1.12; }
+    .section-lead { max-width: 600px; margin: 0; color: var(--muted); }
+
+    .timeline { border-top: 1px solid var(--line); }
+    .role-row {
+      display: grid;
+      grid-template-columns: 190px minmax(0, 1fr);
+      gap: 26px 56px;
+      padding: 28px 0 30px;
+      border-bottom: 1px solid var(--line);
+    }
+    .role-date { color: var(--muted); font-size: 13px; font-weight: 650; }
+    .role-main { min-width: 0; }
+    .role-main h3 { margin: 0; font-size: 20px; line-height: 1.35; }
+    .company { margin: 3px 0 0; color: var(--accent); font-weight: 650; }
+    .role-main ul { display: grid; gap: 7px; margin: 14px 0 0; padding-left: 18px; color: #373c42; }
+    .role-main li::marker { color: var(--accent); }
+
+    .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+    .project { min-width: 0; padding-top: 20px; border-top: 2px solid var(--accent); }
+    .project-type { margin: 0; color: var(--muted); font-size: 12px; font-weight: 700; text-transform: uppercase; }
+    .project h3 { margin: 9px 0 10px; color: var(--accent); font-size: 24px; line-height: 1.2; }
+    .project p { margin: 0; color: #373c42; font-size: 14px; }
+    .project-stack { margin-top: 15px !important; color: var(--muted) !important; font-size: 12px !important; }
+    .project-link {
+      display: inline-flex;
+      margin-top: 18px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    .project-link:hover { color: #294d77; }
+
+    .focus-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+    .focus-item { padding-top: 18px; border-top: 2px solid var(--accent); }
+    .focus-item h3 { margin: 0 0 10px; font-size: 18px; }
+    .focus-item p { margin: 0; color: var(--muted); font-size: 14px; }
+    .stack { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+    .stack span {
+      padding: 5px 10px;
+      border: 1px solid #dfe3e8;
+      border-radius: 2px;
+      color: #39414a;
+      background: #fafbfc;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .credentials-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; }
+    .credential-group { min-width: 0; }
+    .credential-group h3 { margin: 0 0 18px; color: var(--accent); font-size: 18px; }
+    .credential-list { margin: 0; padding: 0; list-style: none; }
+    .credential-list li { padding: 14px 0; border-top: 1px solid var(--line); }
+    .credential-list strong { display: block; font-size: 15px; }
+    .credential-list span { display: block; margin-top: 3px; color: var(--muted); font-size: 13px; }
+
+    .contact-band { padding-block: 56px; color: #fff; background: var(--accent); }
+    .contact-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+    .contact-band h2 { color: #fff; font-size: clamp(28px, 4vw, 38px); }
+    .contact-band p { margin: 8px 0 0; color: #e0e7ef; }
+    .contact-band .button { border-color: #fff; color: #fff; }
+    .contact-band .button:hover { color: var(--accent); background: #fff; }
+    footer { padding-block: 22px; color: var(--muted); font-size: 12px; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
+
+    @media (max-width: 800px) {
+      .section-heading { grid-template-columns: 1fr; gap: 12px; }
+      .role-row { grid-template-columns: 140px minmax(0, 1fr); gap: 18px 28px; }
+      .project-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 620px) {
+      .shell { width: min(var(--content), calc(100% - 36px)); }
+      .topbar { padding-block: 18px; }
+      .nav { gap: 8px 16px; }
+      .hero { padding-top: 56px; }
+      .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .proof-item:nth-child(3) { border-left: 0; border-top: 1px solid var(--line); }
+      .proof-item:nth-child(4) { border-top: 1px solid var(--line); }
+      .role-row { grid-template-columns: 1fr; gap: 8px; }
+      .project-grid, .focus-grid, .credentials-grid { grid-template-columns: 1fr; gap: 28px; }
+      .contact-inner { align-items: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="#top">Nikhil H Kulkarni</a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#focus">Technical focus</a>
+          <a href="#credentials">Credentials</a>
+        </nav>
+        <div class="top-contact" aria-label="Contact links">
+          <a href="tel:+919356511062">+91 93565 11062</a>
+          <a href="mailto:nikhilhk.ind@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/masternikhil/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </header>
+
+      <section class="hero" id="top" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Software engineering · Platform architecture</p>
+          <h1 id="page-title">Nikhil H Kulkarni</h1>
+          <p class="role">Lead Software Engineer · Distributed Systems &amp; Platform Architecture</p>
+          <p class="intro">I build dependable, integration-heavy platforms: Java and Spring Boot services, event-driven systems, and cloud products that make complex work easier to operate. My experience spans engineering leadership, automotive IoT, manufacturing systems, and healthcare software.</p>
+          <div class="hero-meta" aria-label="Location and experience">
+            <span>Bengaluru / Pune, India</span>
+            <span>14+ years in software engineering</span>
+          </div>
+          <div class="actions">
+            <a class="button primary" href="tel:+919356511062">Call +91 93565 11062</a>
+            <a class="button" href="Nikhil_Kulkarni_Q.pdf">Download resume</a>
+            <a class="button" href="mailto:nikhilhk.ind@gmail.com">Email me</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof" aria-label="Selected career highlights">
+        <div class="proof-item"><span class="proof-number">14+</span><span class="proof-label">years building software platforms</span></div>
+        <div class="proof-item"><span class="proof-number">8–9</span><span class="proof-label">engineers led and mentored</span></div>
+        <div class="proof-item"><span class="proof-number">99.9%</span><span class="proof-label">availability on connected-vehicle platform</span></div>
+        <div class="proof-item"><span class="proof-number">4,800+</span><span class="proof-label">downloads of open-source package</span></div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Allwyn Labs</p>
+            <h2 id="projects-title">Products built for real workflows</h2>
+          </div>
+          <p class="section-lead">A selection of live platforms spanning healthcare, peer-to-peer commerce, and global B2B sourcing.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project">
+            <p class="project-type">Healthcare · EMR &amp; billing</p>
+            <h3>CliniQ</h3>
+            <p>A multi-tenant clinic platform for OPD and IPD workflows, billing, and staff management. Its template-driven forms and certificates keep preview, print, and PDF output pixel-consistent.</p>
+            <p class="project-stack">Spring Boot 3.4 · Java 21 · React 19 · TypeScript</p>
+            <a class="project-link" href="https://cliniq.allwynlabs.win/" target="_blank" rel="noopener noreferrer">Explore CliniQ</a>
+          </article>
+          <article class="project">
+            <p class="project-type">Marketplace · Web &amp; mobile</p>
+            <h3>Rentiqo</h3>
+            <p>A peer-to-peer rental marketplace with booking, trust and verification, and payments, delivered through a React web app and React Native apps for iOS and Android.</p>
+            <p class="project-stack">Java · Spring Boot · OCI · React · React Native</p>
+            <a class="project-link" href="https://rentiqo.win" target="_blank" rel="noopener noreferrer">Explore Rentiqo</a>
+          </article>
+          <article class="project">
+            <p class="project-type">B2B · Sourcing &amp; quoting</p>
+            <h3>TradeNexus</h3>
+            <p>A global import/export platform connecting buyers and suppliers through matching and RFQ workflows, built on a Cloudflare edge stack for low-latency access.</p>
+            <p class="project-stack">Next.js 16 · Cloudflare Workers · D1 · R2</p>
+            <a class="project-link" href="https://tradenexus.allwynlabs.win" target="_blank" rel="noopener noreferrer">Explore TradeNexus</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Career</p>
+            <h2 id="experience-title">Experience that scales</h2>
+          </div>
+          <p class="section-lead">From cloud foundations and connected devices to enterprise data flows and clinical platforms, I work where reliability, integration, and clear architecture matter.</p>
+        </div>
+        <div class="timeline">
+          <article class="role-row">
+            <div class="role-date">Nov 2026 – Dec 2026</div>
+            <div class="role-main">
+              <h3>Freelance Architect &amp; Lead Engineer</h3>
+              <p class="company">CliniQ EMR · Healthcare</p>
+              <ul>
+                <li>Architected a production multi-tenant EMR using Spring Boot, React, and PostgreSQL.</li>
+                <li>Implemented hospital-level tenant isolation with PostgreSQL row-level security across clinical, billing, and pharmacy-inventory data.</li>
+                <li>Deployed with Docker, Cloudflare TLS, and nightly encrypted backups.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="role-row">
+            <div class="role-date">Oct 2025 – Oct 2026</div>
+            <div class="role-main">
+              <h3>Lead Software Engineer</h3>
+              <p class="company">Systems Plus Pvt. Ltd. · Pune, India</p>
+              <ul>
+                <li>Modernized customer-sales rollups by moving legacy ETL workflows into Spring Boot microservices and Spring Batch on AWS.</li>
+                <li>Integrated Salesforce and Databricks, resolved cross-system data-integrity issues, and owned production releases and security audits.</li>
+                <li>Owned Medallia integration services that deliver customer-feedback data to enterprise workflows.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="role-row">
+            <div class="role-date">Oct 2020 – Apr 2025</div>
+            <div class="role-main">
+              <h3>Software Engineer II (L6)</h3>
+              <p class="company">Intuit · Mountain View, California</p>
+              <ul>
+                <li>Replaced legacy late-fee and reminder systems with a Redis-backed microservice, reducing processing time by 2–3×.</li>
+                <li>Decomposed monolithic Kafka processing into Spring Boot services and designed a reusable AWS SQS retry framework.</li>
+                <li>Improved production observability, database versioning, and delivery practices across Kubernetes and Jenkins.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="role-row">
+            <div class="role-date">Nov 2016 – Sep 2020</div>
+            <div class="role-main">
+              <h3>Full Stack Engineer · Team Lead</h3>
+              <p class="company">Mercedes-Benz R&amp;D · Menlo Park, California</p>
+              <ul>
+                <li>Led and mentored 8–9 engineers building a cloud platform for millions of connected devices at 99.9% availability.</li>
+                <li>Built Kafka Streams and Elasticsearch telemetry pipelines, plus device-ingestion services on AWS and Azure.</li>
+                <li>Raised unit-test coverage from 70% to 95% and built React Native applications and an open-source Redis pub/sub package.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="role-row">
+            <div class="role-date">Feb 2016 – Jan 2017</div>
+            <div class="role-main">
+              <h3>Senior Software Engineer</h3>
+              <p class="company">Veg.Me · Fremont, California</p>
+              <ul><li>Built event-driven AWS SQS, SNS, and Lambda pipelines alongside real-time Node.js, GraphQL, and Redis services.</li></ul>
+            </div>
+          </article>
+          <article class="role-row">
+            <div class="role-date">Oct 2012 – Apr 2015</div>
+            <div class="role-main">
+              <h3>Senior Software Engineer</h3>
+              <p class="company">Persistent Systems · Pune, India</p>
+              <ul><li>Contributed to early IBM Cloud products.</li></ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="focus" aria-labelledby="focus-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">How I work</p>
+            <h2 id="focus-title">Technical focus</h2>
+          </div>
+          <p class="section-lead">I connect architecture decisions to the realities of delivery: data integrity, recovery, observability, and the people who operate the system.</p>
+        </div>
+        <div class="focus-grid">
+          <article class="focus-item">
+            <h3>Distributed systems</h3>
+            <p>Microservices, event-driven design, integration patterns, API standards, retries, caching, and multi-tenant SaaS.</p>
+          </article>
+          <article class="focus-item">
+            <h3>Engineering leadership</h3>
+            <p>Mentoring, architecture and code-review standards, design decisions, production troubleshooting, and incident response.</p>
+          </article>
+          <article class="focus-item">
+            <h3>Domain platforms</h3>
+            <p>Automotive and connected-vehicle IoT, manufacturing and quality systems, healthcare EMR, and enterprise data workflows.</p>
+          </article>
+        </div>
+        <div class="stack" aria-label="Technologies">
+          <span>Java</span><span>Spring Boot</span><span>Spring Batch</span><span>React</span><span>React Native</span><span>Node.js</span><span>Kafka</span><span>AWS</span><span>Azure</span><span>PostgreSQL</span><span>Redis</span><span>Databricks</span><span>Docker</span><span>Kubernetes</span><span>JUnit</span><span>Mockito</span>
+        </div>
+      </section>
+
+      <section class="section" id="credentials" aria-labelledby="credentials-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Beyond the role</p>
+            <h2 id="credentials-title">Credentials &amp; craft</h2>
+          </div>
+          <p class="section-lead">A mix of applied engineering, invention, open-source work, and formal computer-science education.</p>
+        </div>
+        <div class="credentials-grid">
+          <section class="credential-group" aria-labelledby="patents-title">
+            <h3 id="patents-title">Patents</h3>
+            <ul class="credential-list">
+              <li><strong>A Cargo Tracking System for Tracking a Cargo</strong><span>WO2022037827 · PCT/EP2021/067474</span></li>
+              <li><strong>Peer-to-peer sharing</strong><span>Utility patent pending · self-filed 2025</span></li>
+            </ul>
+          </section>
+          <section class="credential-group" aria-labelledby="education-title">
+            <h3 id="education-title">Education</h3>
+            <ul class="credential-list">
+              <li><strong>Master’s, Computer Science</strong><span>GPA 4.0 / 4.0</span></li>
+              <li><strong>Bachelor’s, Computer Science</strong><span>GPA 7.75 / 10</span></li>
+              <li><strong>Diploma, Computer Science</strong><span>GPA 7.5 / 10</span></li>
+            </ul>
+          </section>
+        </div>
+        <div class="credential-group" style="margin-top: 42px;">
+          <h3>Open source</h3>
+          <ul class="credential-list">
+            <li><strong>react-native-redispubsub</strong><span>Redis pub/sub for React Native · 4,800+ downloads</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="contact-band" aria-labelledby="contact-title">
+        <div class="shell contact-inner">
+          <div>
+            <h2 id="contact-title">Let’s build something dependable.</h2>
+            <p>For engineering leadership, platform architecture, and product work.</p>
+          </div>
+          <a class="button" href="mailto:nikhilhk.ind@gmail.com">nikhilhk.ind@gmail.com</a>
+        </div>
+      </section>
+
+      <footer>
+        <div class="shell footer-inner">
+          <span>Nikhil H Kulkarni · Bengaluru / Pune, India</span>
+          <a href="https://www.linkedin.com/in/masternikhil/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

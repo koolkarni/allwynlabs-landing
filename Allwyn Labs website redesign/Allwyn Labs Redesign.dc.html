@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #ffffff; color: #0d1b26; font-family: "IBM Plex Sans", Helvetica, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: #1257a0; text-decoration: none; }
+  a:hover { color: #0d3f78; }
+  ::selection { background: #cfe1f5; }
+</style>
+</helmet>
+<div style="min-height: 100vh; overflow-x: hidden; background: #ffffff">
+
+  <sc-if value="{{ showTopBar }}" hint-placeholder-val="{{ true }}">
+    <div style="background: #f2f7fc; border-bottom: 1px solid #dde8f3; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 0.04em; color: #4a6274">
+      <div style="max-width: 1320px; margin: 0 auto; padding: 9px 40px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+        <span>ISO/IEC 27001 aligned · SOC 2 practices · NDA-first engagements</span>
+        <span style="display: flex; gap: 20px"><a href="#offices" style="color: #4a6274">Austin, TX &nbsp;·&nbsp; Pune, IN</a><a href="#contact" style="color: #1257a0">+1 (512) 555-0142</a></span>
+      </div>
+    </div>
+  </sc-if>
+
+  <header style="position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.93); backdrop-filter: blur(12px); border-bottom: 1px solid #e4ecf4">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 16px 40px; display: flex; align-items: center; justify-content: space-between; gap: 32px">
+      <a href="#top" style="display: flex; align-items: center; gap: 12px; color: #0d1b26">
+        <svg width="34" height="34" viewBox="0 0 40 40" aria-label="Allwyn Labs">
+          <rect x="1.25" y="1.25" width="37.5" height="37.5" rx="9" fill="#1257a0"></rect>
+          <polygon points="20,8.5 31,31 24.6,31 20,20.6 15.4,31 9,31" fill="#ffffff"></polygon>
+          <rect x="14.6" y="23.4" width="10.8" height="2.6" fill="#1257a0"></rect>
+        </svg>
+        <span style="display: flex; flex-direction: column; line-height: 1.08">
+          <span style="font-size: 16.5px; font-weight: 600; letter-spacing: -0.01em">Allwyn Labs</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 9.5px; letter-spacing: 0.18em; text-transform: uppercase; color: #6b8496">Software Engineering</span>
+        </span>
+      </a>
+      <nav style="display: flex; align-items: center; gap: 30px; font-size: 14.5px; font-weight: 500; color: #33495a">
+        <a href="#services" style="color: #33495a">Services</a>
+        <a href="#industries" style="color: #33495a">Industries</a>
+        <a href="#work" style="color: #33495a">Case studies</a>
+        <a href="#offices" style="color: #33495a">Global</a>
+        <a href="#brand" style="color: #33495a">Brand</a>
+        <a href="#contact" style="padding: 11px 20px; border-radius: 4px; background: #1257a0; color: #ffffff; font-weight: 600" style-hover="background: #0d3f78">{{ ctaLabel }}</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" style="background: linear-gradient(180deg, #f4f9fe 0%, #ffffff 100%); border-bottom: 1px solid #e4ecf4">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 88px 40px 76px; display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 64px; align-items: center">
+      <div>
+        <div style="display: inline-flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #1257a0; background: #eaf2fb; border: 1px solid #d3e4f5; border-radius: 3px; padding: 7px 12px">
+          Austin, USA &nbsp;·&nbsp; Pune, India
+        </div>
+        <h1 style="margin: 24px 0 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 62px; line-height: 1.04; letter-spacing: -0.025em; font-weight: 600; color: #0b1f30; text-wrap: balance">Enterprise software, engineered across two time zones.</h1>
+        <p style="margin: 24px 0 0; max-width: 620px; font-size: 18.5px; line-height: 1.62; color: #445d6f; text-wrap: pretty">Allwyn Labs is a software engineering firm delivering web platforms, mobile applications and AI-enabled products for clients worldwide. US-based programme management in Austin, a senior delivery team in Pune — one accountable contract, continuous coverage.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px">
+          <a href="#contact" style="padding: 15px 26px; border-radius: 4px; background: #1257a0; color: #fff; font-weight: 600; font-size: 15px" style-hover="background: #0d3f78">Book a discovery call</a>
+          <a href="#work" style="padding: 15px 26px; border-radius: 4px; background: #fff; border: 1px solid #c9dcee; color: #0f3f6d; font-weight: 600; font-size: 15px" style-hover="background: #f4f9fe">View case studies</a>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 34px; margin-top: 44px; padding-top: 26px; border-top: 1px solid #e4ecf4">
+          <div><div style="font-family: 'Source Serif 4', serif; font-size: 30px; font-weight: 600; color: #0b1f30">120+</div><div style="font-size: 13px; color: #6b8496; margin-top: 2px">Projects delivered</div></div>
+          <div><div style="font-family: 'Source Serif 4', serif; font-size: 30px; font-weight: 600; color: #0b1f30">14</div><div style="font-size: 13px; color: #6b8496; margin-top: 2px">Countries served</div></div>
+          <div><div style="font-family: 'Source Serif 4', serif; font-size: 30px; font-weight: 600; color: #0b1f30">45</div><div style="font-size: 13px; color: #6b8496; margin-top: 2px">Engineers &amp; analysts</div></div>
+          <div><div style="font-family: 'Source Serif 4', serif; font-size: 30px; font-weight: 600; color: #0b1f30">97%</div><div style="font-size: 13px; color: #6b8496; margin-top: 2px">Client retention</div></div>
+        </div>
+      </div>
+      <div style="border: 1px solid #dde8f3; border-radius: 8px; background: #fff; box-shadow: 0 18px 44px rgba(18, 87, 160, 0.09); overflow: hidden">
+        <div style="padding: 16px 20px; border-bottom: 1px solid #e8eff7; background: #f8fbfe; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #6b8496">Engagement snapshot</div>
+        <div style="padding: 22px 20px; display: flex; flex-direction: column; gap: 16px">
+          <div style="display: flex; justify-content: space-between; gap: 16px; font-size: 14.5px"><span style="color: #6b8496">Contracting entity</span><span style="font-weight: 600; color: #0b1f30">Allwyn Labs LLC — Austin, TX</span></div>
+          <div style="display: flex; justify-content: space-between; gap: 16px; font-size: 14.5px"><span style="color: #6b8496">Delivery centre</span><span style="font-weight: 600; color: #0b1f30">Pune, Maharashtra, India</span></div>
+          <div style="display: flex; justify-content: space-between; gap: 16px; font-size: 14.5px"><span style="color: #6b8496">Overlap hours</span><span style="font-weight: 600; color: #0b1f30">4 hrs daily (CT ↔ IST)</span></div>
+          <div style="display: flex; justify-content: space-between; gap: 16px; font-size: 14.5px"><span style="color: #6b8496">Engagement models</span><span style="font-weight: 600; color: #0b1f30">Fixed scope · T&amp;M · Dedicated pod</span></div>
+          <div style="display: flex; justify-content: space-between; gap: 16px; font-size: 14.5px"><span style="color: #6b8496">Typical kickoff</span><span style="font-weight: 600; color: #0b1f30">10 business days</span></div>
+          <div style="margin-top: 4px; padding: 14px 16px; border-radius: 5px; background: #f2f7fc; border: 1px solid #dde8f3; font-size: 13.5px; line-height: 1.55; color: #445d6f">Every engagement starts with a paid two-week discovery: architecture review, risk register and a fixed delivery plan you own outright.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="border-bottom: 1px solid #e4ecf4; background: #fff">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 26px 40px; display: flex; align-items: center; gap: 40px; flex-wrap: wrap">
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #93a7b5">Trusted by teams in</span>
+      <div style="display: flex; flex-wrap: wrap; gap: 34px; font-size: 14.5px; font-weight: 500; color: #7d93a3">
+        <span>United States</span><span>United Kingdom</span><span>UAE</span><span>Germany</span><span>Australia</span><span>Singapore</span><span>India</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" style="max-width: 1320px; margin: 0 auto; padding: 84px 40px">
+    <div style="display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items: start">
+      <div>
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #1257a0">01 — Services</div>
+        <h2 style="margin: 14px 0 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; line-height: 1.12; letter-spacing: -0.02em; font-weight: 600; color: #0b1f30">Full-lifecycle engineering, from architecture to run.</h2>
+        <p style="margin: 18px 0 0; font-size: 16.5px; line-height: 1.62; color: #445d6f">We take products from a blank repository to production support — and we stay on after launch. Practices are staffed by senior engineers with a documented handover at every phase gate.</p>
+        <a href="#contact" style="display: inline-block; margin-top: 22px; font-weight: 600; font-size: 15px">Request our capability deck →</a>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: #e4ecf4; border: 1px solid #e4ecf4; border-radius: 8px; overflow: hidden">
+        <sc-for list="{{ services }}" as="s" hint-placeholder-count="6">
+          <div style="background: #fff; padding: 26px 24px" style-hover="background: #f8fbfe">
+            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #93a7b5">{{ s.num }}</div>
+            <h3 style="margin: 10px 0 0; font-size: 17.5px; font-weight: 600; color: #0b1f30">{{ s.title }}</h3>
+            <p style="margin: 9px 0 0; font-size: 14.5px; line-height: 1.58; color: #5b7285">{{ s.body }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="industries" style="background: #f4f9fe; border-top: 1px solid #e4ecf4; border-bottom: 1px solid #e4ecf4">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 78px 40px">
+      <div style="display: flex; align-items: end; justify-content: space-between; gap: 32px; flex-wrap: wrap">
+        <div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #1257a0">02 — Industries</div>
+          <h2 style="margin: 14px 0 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 38px; letter-spacing: -0.02em; font-weight: 600; color: #0b1f30">Domain teams, not generalists</h2>
+        </div>
+        <p style="max-width: 460px; font-size: 15.5px; line-height: 1.6; color: #5b7285; margin: 0">Each vertical has its own compliance checklist, reference architecture and reusable modules — so discovery starts from a baseline, not from zero.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 38px">
+        <sc-for list="{{ industries }}" as="i" hint-placeholder-count="8">
+          <div style="background: #fff; border: 1px solid #dde8f3; border-radius: 6px; padding: 22px 20px">
+            <h3 style="margin: 0; font-size: 16px; font-weight: 600; color: #0b1f30">{{ i.name }}</h3>
+            <p style="margin: 8px 0 0; font-size: 13.5px; line-height: 1.55; color: #5b7285">{{ i.note }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" style="max-width: 1320px; margin: 0 auto; padding: 84px 40px">
+    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #1257a0">03 — Case studies</div>
+    <h2 style="margin: 14px 0 34px; font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; letter-spacing: -0.02em; font-weight: 600; color: #0b1f30">Selected engagements</h2>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px">
+      <sc-for list="{{ cases }}" as="c" hint-placeholder-count="3">
+        <article style="border: 1px solid #dde8f3; border-radius: 8px; overflow: hidden; background: #fff">
+          <div style="height: 168px; background: repeating-linear-gradient(135deg, #eaf2fb 0 10px, #f6fafe 10px 20px); border-bottom: 1px solid #e8eff7; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 0.1em; color: #8ba3b5; text-transform: uppercase">{{ c.image }}</div>
+          <div style="padding: 22px 22px 24px">
+            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #1257a0">{{ c.sector }}</div>
+            <h3 style="margin: 10px 0 0; font-size: 19px; font-weight: 600; line-height: 1.3; color: #0b1f30">{{ c.title }}</h3>
+            <p style="margin: 10px 0 0; font-size: 14.5px; line-height: 1.6; color: #5b7285">{{ c.body }}</p>
+            <div style="display: flex; gap: 26px; margin-top: 18px; padding-top: 16px; border-top: 1px solid #eef4f9">
+              <div><div style="font-family: 'Source Serif 4', serif; font-size: 22px; font-weight: 600; color: #1257a0">{{ c.metric1 }}</div><div style="font-size: 12px; color: #7d93a3">{{ c.label1 }}</div></div>
+              <div><div style="font-family: 'Source Serif 4', serif; font-size: 22px; font-weight: 600; color: #1257a0">{{ c.metric2 }}</div><div style="font-size: 12px; color: #7d93a3">{{ c.label2 }}</div></div>
+            </div>
+          </div>
+        </article>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="background: #0b2c4a; color: #e7f0f8">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 76px 40px; display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 56px; align-items: center">
+      <div>
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #7fb2dd">04 — How we work</div>
+        <h2 style="margin: 14px 0 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 38px; line-height: 1.14; letter-spacing: -0.02em; font-weight: 600; color: #fff">A delivery method you can audit.</h2>
+        <p style="margin: 18px 0 0; font-size: 16px; line-height: 1.65; color: #b9d0e4">Weekly demos, a shared risk register, and code in your repositories from day one. No black boxes, no surprise change orders.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.14); border-radius: 8px; overflow: hidden">
+        <sc-for list="{{ steps }}" as="p" hint-placeholder-count="4">
+          <div style="background: #0d3355; padding: 26px 24px">
+            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #7fb2dd">{{ p.num }}</div>
+            <h3 style="margin: 10px 0 0; font-size: 17px; font-weight: 600; color: #fff">{{ p.title }}</h3>
+            <p style="margin: 9px 0 0; font-size: 14px; line-height: 1.58; color: #b9d0e4">{{ p.body }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="offices" style="max-width: 1320px; margin: 0 auto; padding: 84px 40px">
+    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #1257a0">05 — Global footprint</div>
+    <h2 style="margin: 14px 0 34px; font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; letter-spacing: -0.02em; font-weight: 600; color: #0b1f30">Two offices, one delivery clock</h2>
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px">
+      <div style="border: 1px solid #dde8f3; border-radius: 8px; padding: 30px; background: #f8fbfe">
+        <div style="display: flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #1257a0">Headquarters</div>
+        <h3 style="margin: 12px 0 0; font-family: 'Source Serif 4', serif; font-size: 28px; font-weight: 600; color: #0b1f30">Austin, Texas — USA</h3>
+        <p style="margin: 12px 0 0; font-size: 15px; line-height: 1.62; color: #5b7285">Client partnership, solution architecture and programme management. Contracts, invoicing and security reviews are handled here under US law.</p>
+        <div style="display: flex; flex-direction: column; gap: 7px; margin-top: 20px; font-size: 14px; color: #445d6f">
+          <span>Business hours — 9:00–18:00 CT</span>
+          <span>+1 (512) 555-0142</span>
+          <span><a href="#contact">austin@allwynlabs.win</a></span>
+        </div>
+      </div>
+      <div style="border: 1px solid #dde8f3; border-radius: 8px; padding: 30px; background: #f8fbfe">
+        <div style="display: flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #1257a0">Delivery centre</div>
+        <h3 style="margin: 12px 0 0; font-family: 'Source Serif 4', serif; font-size: 28px; font-weight: 600; color: #0b1f30">Pune, Maharashtra — India</h3>
+        <p style="margin: 12px 0 0; font-size: 15px; line-height: 1.62; color: #5b7285">Engineering, QA, data and AI practices. Dedicated pods work IST with a guaranteed four-hour overlap with US and European clients.</p>
+        <div style="display: flex; flex-direction: column; gap: 7px; margin-top: 20px; font-size: 14px; color: #445d6f">
+          <span>Business hours — 10:00–19:00 IST</span>
+          <span>+91 20 5550 0142</span>
+          <span><a href="#contact">pune@allwynlabs.win</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand" style="background: #f4f9fe; border-top: 1px solid #e4ecf4; border-bottom: 1px solid #e4ecf4">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 78px 40px">
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #1257a0">06 — Identity</div>
+      <h2 style="margin: 14px 0 8px; font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; letter-spacing: -0.02em; font-weight: 600; color: #0b1f30">The logo</h2>
+      <p style="margin: 0 0 34px; max-width: 640px; font-size: 16px; line-height: 1.62; color: #5b7285">An <strong>A</strong> built as a rising chevron with a crossbar — a mark that reads as both the letter and an upward path. Geometric, reproducible at 16px, and legible in one colour for stamps, invoices and app icons.</p>
+      <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 22px">
+        <div style="background: #fff; border: 1px solid #dde8f3; border-radius: 8px; padding: 46px 40px; display: flex; flex-direction: column; gap: 40px">
+          <div style="display: flex; align-items: center; gap: 18px">
+            <svg width="72" height="72" viewBox="0 0 40 40" aria-label="Allwyn Labs primary mark">
+              <rect x="0" y="0" width="40" height="40" rx="9" fill="#1257a0"></rect>
+              <polygon points="20,8.5 31,31 24.6,31 20,20.6 15.4,31 9,31" fill="#ffffff"></polygon>
+              <rect x="14.6" y="23.4" width="10.8" height="2.6" fill="#1257a0"></rect>
+            </svg>
+            <div style="display: flex; flex-direction: column; line-height: 1.05">
+              <span style="font-size: 34px; font-weight: 600; letter-spacing: -0.02em; color: #0b1f30">Allwyn Labs</span>
+              <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: #6b8496; margin-top: 6px">Software Engineering</span>
+            </div>
+          </div>
+          <div style="display: flex; align-items: end; gap: 30px; flex-wrap: wrap; padding-top: 30px; border-top: 1px solid #eef4f9">
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+              <svg width="48" height="48" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#0b2c4a"></rect><polygon points="20,8.5 31,31 24.6,31 20,20.6 15.4,31 9,31" fill="#ffffff"></polygon><rect x="14.6" y="23.4" width="10.8" height="2.6" fill="#0b2c4a"></rect></svg>
+              <span style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #7d93a3">Navy</span>
+            </div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+              <svg width="48" height="48" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#ffffff" stroke="#dde8f3"></rect><polygon points="20,8.5 31,31 24.6,31 20,20.6 15.4,31 9,31" fill="#1257a0"></polygon><rect x="14.6" y="23.4" width="10.8" height="2.6" fill="#ffffff"></rect></svg>
+              <span style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #7d93a3">Reversed</span>
+            </div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+              <svg width="48" height="48" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#0d1b26"></rect><polygon points="20,8.5 31,31 24.6,31 20,20.6 15.4,31 9,31" fill="#ffffff"></polygon><rect x="14.6" y="23.4" width="10.8" height="2.6" fill="#0d1b26"></rect></svg>
+              <span style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #7d93a3">Mono</span>
+            </div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+              <svg width="26" height="26" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#1257a0"></rect><polygon points="20,8.5 31,31 24.6,31 20,20.6 15.4,31 9,31" fill="#ffffff"></polygon><rect x="14.6" y="23.4" width="10.8" height="2.6" fill="#1257a0"></rect></svg>
+              <span style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #7d93a3">16px</span>
+            </div>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 22px">
+          <div style="background: #fff; border: 1px solid #dde8f3; border-radius: 8px; padding: 26px">
+            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #6b8496">Palette</div>
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px">
+              <div><div style="height: 54px; border-radius: 5px; background: #1257a0"></div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #7d93a3; margin-top: 6px">#1257A0</div></div>
+              <div><div style="height: 54px; border-radius: 5px; background: #0b2c4a"></div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #7d93a3; margin-top: 6px">#0B2C4A</div></div>
+              <div><div style="height: 54px; border-radius: 5px; background: #eaf2fb"></div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #7d93a3; margin-top: 6px">#EAF2FB</div></div>
+              <div><div style="height: 54px; border-radius: 5px; background: #fff; border: 1px solid #dde8f3"></div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #7d93a3; margin-top: 6px">#FFFFFF</div></div>
+            </div>
+          </div>
+          <div style="background: #fff; border: 1px solid #dde8f3; border-radius: 8px; padding: 26px; flex: 1">
+            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #6b8496">Typography</div>
+            <div style="font-family: 'Source Serif 4', serif; font-size: 30px; font-weight: 600; color: #0b1f30; margin-top: 14px">Source Serif 4</div>
+            <div style="font-size: 12.5px; color: #7d93a3">Headlines — semibold, tight tracking</div>
+            <div style="font-size: 22px; font-weight: 500; color: #0b1f30; margin-top: 18px">IBM Plex Sans</div>
+            <div style="font-size: 12.5px; color: #7d93a3">Body, navigation, UI</div>
+            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 17px; color: #0b1f30; margin-top: 18px">IBM Plex Mono</div>
+            <div style="font-size: 12.5px; color: #7d93a3">Labels, data, credentials</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1320px; margin: 0 auto; padding: 78px 40px">
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px">
+      <sc-for list="{{ quotes }}" as="q" hint-placeholder-count="2">
+        <blockquote style="margin: 0; border: 1px solid #dde8f3; border-radius: 8px; padding: 34px; background: #fff">
+          <p style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 21px; line-height: 1.5; color: #0b1f30">“{{ q.text }}”</p>
+          <footer style="margin-top: 20px; font-size: 14px; color: #5b7285">{{ q.who }}</footer>
+        </blockquote>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="contact" style="background: #0b2c4a; color: #e7f0f8">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 76px 40px; display: grid; grid-template-columns: 1fr 0.9fr; gap: 60px; align-items: start">
+      <div>
+        <h2 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 42px; line-height: 1.1; letter-spacing: -0.02em; font-weight: 600; color: #fff">Tell us what you're building.</h2>
+        <p style="margin: 18px 0 0; max-width: 520px; font-size: 16.5px; line-height: 1.65; color: #b9d0e4">Send a brief and we'll reply within one business day with a named engineer, an indicative timeline and two comparable projects. NDA on request before the first call.</p>
+        <div style="display: flex; gap: 44px; margin-top: 34px; flex-wrap: wrap">
+          <div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #7fb2dd">Austin</div><div style="margin-top: 8px; font-size: 15px">+1 (512) 555-0142</div></div>
+          <div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #7fb2dd">Pune</div><div style="margin-top: 8px; font-size: 15px">+91 20 5550 0142</div></div>
+          <div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #7fb2dd">Email</div><div style="margin-top: 8px; font-size: 15px">hello@allwynlabs.win</div></div>
+        </div>
+      </div>
+      <form style="background: #fff; border-radius: 8px; padding: 28px; display: grid; gap: 14px" onSubmit="{{ onSubmit }}">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px">
+          <label style="display: grid; gap: 6px; font-size: 12.5px; color: #5b7285">Full name<input type="text" placeholder="Jane Alvarez" style="padding: 12px; border: 1px solid #d3e0eb; border-radius: 4px; font-size: 14.5px; font-family: inherit; color: #0b1f30" /></label>
+          <label style="display: grid; gap: 6px; font-size: 12.5px; color: #5b7285">Work email<input type="email" placeholder="jane@company.com" style="padding: 12px; border: 1px solid #d3e0eb; border-radius: 4px; font-size: 14.5px; font-family: inherit; color: #0b1f30" /></label>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px">
+          <label style="display: grid; gap: 6px; font-size: 12.5px; color: #5b7285">Company<input type="text" placeholder="Company Inc." style="padding: 12px; border: 1px solid #d3e0eb; border-radius: 4px; font-size: 14.5px; font-family: inherit; color: #0b1f30" /></label>
+          <label style="display: grid; gap: 6px; font-size: 12.5px; color: #5b7285">Budget range<select style="padding: 12px; border: 1px solid #d3e0eb; border-radius: 4px; font-size: 14.5px; font-family: inherit; color: #0b1f30; background: #fff"><option>Under $25k</option><option>$25k – $75k</option><option>$75k – $200k</option><option>$200k+</option></select></label>
+        </div>
+        <label style="display: grid; gap: 6px; font-size: 12.5px; color: #5b7285">Project brief<textarea rows="4" placeholder="What are you building, and what's the deadline?" style="padding: 12px; border: 1px solid #d3e0eb; border-radius: 4px; font-size: 14.5px; font-family: inherit; color: #0b1f30; resize: vertical"></textarea></label>
+        <button type="submit" style="margin-top: 4px; padding: 14px; border: none; border-radius: 4px; background: #1257a0; color: #fff; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer" style-hover="background: #0d3f78">{{ submitLabel }}</button>
+        <p style="margin: 2px 0 0; font-size: 12px; line-height: 1.5; color: #7d93a3">We use your details only to respond to this enquiry.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer style="background: #081f34; color: #9fbdd4">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 46px 40px; display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; font-size: 13.5px">
+      <div style="display: flex; align-items: center; gap: 12px">
+        <svg width="26" height="26" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#ffffff"></rect><polygon points="20,8.5 31,31 24.6,31 20,20.6 15.4,31 9,31" fill="#081f34"></polygon><rect x="14.6" y="23.4" width="10.8" height="2.6" fill="#ffffff"></rect></svg>
+        <span style="color: #fff; font-weight: 600">Allwyn Labs</span>
+      </div>
+      <span>© 2026 Allwyn Labs LLC · Austin, TX &amp; Pune, IN</span>
+      <span style="display: flex; gap: 22px"><a href="#top" style="color: #9fbdd4">Privacy</a><a href="#top" style="color: #9fbdd4">Terms</a><a href="#contact" style="color: #9fbdd4">Careers</a></span>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showTopBar&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;ctaLabel&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Talk to an expert&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;submitLabel&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Send brief&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      showTopBar: this.props.showTopBar ?? true,
+      ctaLabel: this.props.ctaLabel ?? "Talk to an expert",
+      submitLabel: this.props.submitLabel ?? "Send brief",
+      onSubmit: (e) => e.preventDefault(),
+      services: [
+        { num: "S01", title: "Custom web platforms", body: "React, Next.js and .NET builds with design systems, SSO and audit-ready reporting." },
+        { num: "S02", title: "Mobile applications", body: "Native and cross-platform apps, store submission, crash and release management." },
+        { num: "S03", title: "AI & data engineering", body: "RAG assistants, document automation and forecasting on your own governed data." },
+        { num: "S04", title: "SaaS product development", body: "Multi-tenant architecture, metering, billing and enterprise onboarding flows." },
+        { num: "S05", title: "Cloud & DevOps", body: "AWS and Azure landing zones, IaC, CI/CD and cost optimisation reviews." },
+        { num: "S06", title: "Managed support", body: "24/5 follow-the-sun support with SLAs, monitoring and quarterly roadmaps." }
+      ],
+      industries: [
+        { name: "Financial services", note: "Payments, lending workflows and regulatory reporting." },
+        { name: "Healthcare", note: "HIPAA-aligned portals, scheduling and clinical data exchange." },
+        { name: "Logistics", note: "Fleet visibility, route planning and warehouse integrations." },
+        { name: "Manufacturing", note: "MES dashboards, IoT telemetry and quality traceability." },
+        { name: "Retail & e-commerce", note: "Headless storefronts, PIM and loyalty engines." },
+        { name: "Education", note: "LMS platforms, assessments and student analytics." },
+        { name: "Real estate", note: "Listing platforms, CRM and document automation." },
+        { name: "Public sector", note: "Accessible citizen services and open-data portals." }
+      ],
+      cases: [
+        { image: "Client platform screenshot", sector: "Financial services · USA", title: "Loan origination rebuilt in 19 weeks", body: "Replaced a legacy underwriting tool with a modular platform and automated document checks.", metric1: "64%", label1: "Faster approvals", metric2: "19 wks", label2: "To production" },
+        { image: "Mobile app screens", sector: "Logistics · UAE", title: "Driver app for a 900-vehicle fleet", body: "Offline-first mobile app with live dispatch, proof of delivery and route analytics.", metric1: "900+", label1: "Vehicles live", metric2: "4.7★", label2: "Store rating" },
+        { image: "AI assistant interface", sector: "Healthcare · UK", title: "Clinical document assistant", body: "Retrieval assistant over 1.2M records with clinician review and full audit trail.", metric1: "1.2M", label1: "Records indexed", metric2: "11 hrs", label2: "Saved weekly" }
+      ],
+      steps: [
+        { num: "P01", title: "Discovery & scope", body: "Two weeks: architecture review, risks, estimate and a plan you own." },
+        { num: "P02", title: "Pod mobilisation", body: "Named senior engineers, your repos, your board, weekly demos." },
+        { num: "P03", title: "Build & assure", body: "Automated tests, security scans and a signed-off phase gate each sprint." },
+        { num: "P04", title: "Launch & run", body: "Handover docs, monitoring and an SLA-backed support contract." }
+      ],
+      quotes: [
+        { text: "The Austin team scoped it honestly and the Pune engineers were in our standups every morning. It felt like one team, not an outsourcing arrangement.", who: "VP Engineering — logistics group, Dubai" },
+        { text: "They delivered the platform on the fixed date and stayed for a year of support. The documentation alone was worth the contract.", who: "CTO — regional lender, Texas" }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
