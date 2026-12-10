@@ -320,6 +320,9 @@
   }
   .id-photo img{ width:100%; height:100%; object-fit:cover; display:block; }
   .id-identity h3{ font-size: 1.15rem; line-height:1.25; }
+  .id-identity h3 a{ color:inherit; text-decoration:none; text-underline-offset:4px; }
+  .id-identity h3 a:hover{ color:var(--primary); text-decoration:underline; }
+  .id-identity h3 a:focus-visible{ outline:2px solid var(--primary); outline-offset:3px; }
   .id-role{
     font-family:"IBM Plex Mono",monospace; font-size:0.72rem; font-weight:600;
     color: var(--primary); margin-top: 0.3rem;
@@ -646,7 +649,7 @@
           <div class="id-head">
             <div class="id-photo"><img src="img/nikhil.jpeg" alt="Nikhil H. Kulkarni" style="object-position:50% 18%;"></div>
             <div class="id-identity">
-              <h3>Nikhil H. Kulkarni</h3>
+              <h3><a href="resume/nikhil-profile.html">Nikhil H. Kulkarni</a></h3>
               <p class="id-role">Full-Stack Engineer</p>
             </div>
           </div>
